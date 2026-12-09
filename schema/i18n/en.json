@@ -1,0 +1,8 @@
+{
+  "plugin.artfiles-dns.name": "ArtFiles",
+  "plugin.artfiles-dns.description": "ACME DNS-01 via ArtFiles.",
+  "plugin.artfiles-dns.access.username": "API username",
+  "plugin.artfiles-dns.access.password": "API password",
+  "plugin.artfiles-dns.config.serverName": "Your server name",
+  "plugin.artfiles-dns.config.httpTimeout": "API request timeout in seconds"
+}

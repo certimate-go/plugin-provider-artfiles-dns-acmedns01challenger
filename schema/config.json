@@ -1,0 +1,19 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "artfiles-dns",
+  "category": "apply",
+  "schema": {
+    "columns": [
+      {
+        "name": "serverName",
+        "valueType": "text",
+        "labelKey": "plugin.artfiles-dns.config.serverName"
+      },
+      {
+        "name": "httpTimeout",
+        "valueType": "number",
+        "labelKey": "plugin.artfiles-dns.config.httpTimeout"
+      }
+    ]
+  }
+}

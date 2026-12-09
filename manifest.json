@@ -1,0 +1,14 @@
+{
+  "version": "0.1.0",
+  "provider_type": "artfiles-dns",
+  "access_provider_type": "artfiles-dns",
+  "capability": "dns",
+  "protocol_version": 4,
+  "binary": "artfiles-dns.exe",
+  "icon": "icon.png",
+  "usages": [
+    "dns"
+  ],
+  "display_name_key": "plugin.artfiles-dns.name",
+  "description": "ACME DNS-01 via ArtFiles."
+}

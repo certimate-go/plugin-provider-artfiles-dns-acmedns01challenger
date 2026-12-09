@@ -1,0 +1,8 @@
+{
+  "plugin.artfiles-dns.name": "ArtFiles",
+  "plugin.artfiles-dns.description": "通过 ArtFiles 完成 ACME DNS-01 验证。",
+  "plugin.artfiles-dns.access.username": "用户名",
+  "plugin.artfiles-dns.access.password": "密码",
+  "plugin.artfiles-dns.config.serverName": "服务器 名称",
+  "plugin.artfiles-dns.config.httpTimeout": "HTTP 超时"
+}

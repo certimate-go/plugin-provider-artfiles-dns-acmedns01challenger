@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "artfiles-dns",
+  "category": "access",
+  "schema": {
+    "columns": [
+      {
+        "name": "username",
+        "valueType": "text",
+        "labelKey": "plugin.artfiles-dns.access.username",
+        "required": true
+      },
+      {
+        "name": "password",
+        "valueType": "secret",
+        "labelKey": "plugin.artfiles-dns.access.password",
+        "secret": true,
+        "required": true
+      }
+    ]
+  }
+}
